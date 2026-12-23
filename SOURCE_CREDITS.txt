@@ -1,0 +1,963 @@
+LUMYNTH MOTION — 156 SOUND EFFECTS PACK (@lumynth.motion)
+Source credits
+
+Every recorded layer in this product comes from a recording that its maker dedicated to the public domain
+under Creative Commons CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/).
+CC0 does not require credit; we give it here with thanks. These recordings remain in the public domain and
+can be downloaded free from the links below. The recordists, Freesound and Kenney are not affiliated with
+@lumynth.motion and do not endorse this product.
+
+Curated and packaged for motion designers and video creators by @lumynth.motion. Some layers (sub weight, tones and some textures) were synthesised with our own code. No sound contains
+output from a generative audio model.
+
+Recordings from Freesound (freesound.org): 232
+
+13GPanska_Gorbusinova_Anna: "Putting ice cubes into glassWAV"
+  https://freesound.org/s/377995/
+  used in: Ice Clink
+
+15FPanska_KristynaHaupt: "17_stamp, rubber, plastic"
+  https://freesound.org/people/15FPanska_KristynaHaupt/sounds/461888/
+  used in: Stamp
+
+1urker: "box.wav"
+  https://freesound.org/people/1urker/sounds/456977/
+  used in: Lumber
+
+_micro: "Roomy Acoustic Floor Stomps Kick"
+  https://freesound.org/people/_micro/sounds/478307/
+  used in: Stomp
+
+acrober: "perfume spray_1-2"
+  https://freesound.org/people/acrober/sounds/86117/
+  used in: Spritz
+
+adeluc4: "camera flash charge"
+  https://freesound.org/people/adeluc4/sounds/125326/
+  used in: Flash Charge
+
+Agonda: "ice cubes in a glass.wav"
+  https://freesound.org/s/210586/
+  used in: Ice Clink
+
+akennedybrewer: "Fabric Flap"
+  https://freesound.org/people/akennedybrewer/sounds/389170/
+  used in: Unveil
+
+alan3809: "Anvil Strikes_5.wav"
+  https://freesound.org/people/alan3809/sounds/103071/
+  used in: Forge
+
+AlanCat: "rockfall1b"
+  https://freesound.org/people/AlanCat/sounds/381645/
+  used in: Rockfall
+
+AlaskaRobotics: "service bell ring"
+  https://freesound.org/people/AlaskaRobotics/sounds/221515/
+  used in: Service Bell
+
+AlaskaRobotics: "waving flag"
+  https://freesound.org/people/AlaskaRobotics/sounds/221090/
+  used in: Flagsnap
+
+amholma: "Shower curtain"
+  https://freesound.org/people/amholma/sounds/344363/
+  used in: Curtain
+
+ani_music: "Opening a steel padlock shackle (Take C)"
+  https://freesound.org/people/ani_music/sounds/632489/
+  used in: Latch, Vault
+
+Anthousai: "pentax me - film wind 03.wav"
+  https://freesound.org/people/Anthousai/sounds/337178/
+  used in: Capture
+
+augustagui: "LEQUE BATENDO (hand fan opened hard)"
+  https://freesound.org/people/augustagui/sounds/743226/
+  used in: Fan Snap
+
+bassimat: "Computer Monitor Power Supply Converter Electromagnetic Field Recording"
+  https://freesound.org/people/bassimat/sounds/869579/
+  used in: Interference
+
+bassmosphere: "Relay and loud click"
+  https://freesound.org/people/bassmosphere/sounds/384701/
+  used in: Relaybank
+
+Beetlemuse: "Retail Scanner (1)"
+  https://freesound.org/s/529825/
+  used in: Scan Confirm
+
+bigmonmulgrew: "mechanical key hard"
+  https://freesound.org/people/bigmonmulgrew/sounds/378085/
+  used in: Keystroke, Service Bell
+
+blaukreuz: "140618_Teilungswehr_Sub_01.wav"
+  https://freesound.org/people/blaukreuz/sounds/241017/
+  used in: Undertow
+
+bmacphail: "Disposable Camera Wind Up"
+  https://freesound.org/people/bmacphail/sounds/569535/
+  used in: Advance
+
+brandondelehoy: "Jacket/Cloth Rustle 10"
+  https://freesound.org/people/brandondelehoy/sounds/494796/
+  used in: Drape
+
+BrendanSound12: "Ping Pong Ball.wav"
+  https://freesound.org/s/445164/
+  used in: Ping Pong
+
+Breviceps: "Passing Car (Wet road)"
+  https://freesound.org/people/Breviceps/sounds/462862/
+  used in: Overtake
+
+Breviceps: "Thud / Falling on wooden floor / Snapping, breaking neck"
+  https://freesound.org/people/Breviceps/sounds/447922/
+  used in: Hardbound
+
+brunoboselli: "Air (or steam) pressure release"
+  https://freesound.org/people/brunoboselli/sounds/457294/
+  used in: Airlock
+
+buzzatsea: "opening closing jewelry box"
+  https://freesound.org/people/buzzatsea/sounds/474173/
+  used in: Jewel Box
+
+carthach: "bowed_hihat5.wav"
+  https://freesound.org/people/carthach/sounds/94562/
+  used in: Ascent
+
+cb9382: "Attaching Joy-cons to a Nintendo Switch 2"
+  https://freesound.org/people/cb9382/sounds/876257/
+  used in: Magsnap
+
+ceich93: "BowedCymbal_1.wav"
+  https://freesound.org/people/ceich93/sounds/333064/
+  used in: Tension
+
+CHallSmith: "Projector, Kodak Carousel 35mm"
+  https://freesound.org/s/870605/
+  used in: Slide Change
+
+corkob: "CRT computer monitor startup"
+  https://freesound.org/people/corkob/sounds/415594/
+  used in: Tube On
+
+Crinkem: "Leather Stress 1 (Short)"
+  https://freesound.org/people/Crinkem/sounds/501015/
+  used in: Drape
+
+CVLTIV8R: "quartz crystal tapping ceramic plate-004.wav"
+  https://freesound.org/people/CVLTIV8R/sounds/800115/
+  used in: Fracture
+
+Danjocross: "Several low fast swooshes (hollow plastic pipe swung past the mic)"
+  https://freesound.org/people/Danjocross/sounds/507470/
+  used in: Hollow
+
+dasebr: "Breaking a glass bottle"
+  https://freesound.org/people/dasebr/sounds/212698/
+  used in: Shatter
+
+davidjwoll: "cymbal_roll_quiet_2.wav"
+  https://freesound.org/people/davidjwoll/sounds/85488/
+  used in: Inhale
+
+Deathscyp: "Breaker-1.wav"
+  https://freesound.org/people/Deathscyp/sounds/404049/
+  used in: Datastream
+
+deraj: "Pop sound"
+  https://freesound.org/people/deraj/sounds/202230/
+  used in: Uncork
+
+derplayer: "explosion_02.wav"
+  https://freesound.org/people/derplayer/sounds/587184/
+  used in: Payload
+
+dersinnsspace: "Tibetan bowl_center hit"
+  https://freesound.org/people/dersinnsspace/sounds/421829/
+  used in: Unveil
+
+digital.arts.MA: "slamming books on a table"
+  https://freesound.org/people/digital.arts.MA/sounds/729104/
+  used in: Tome
+
+dirtydowntowner: "Taiko (percussion solo)"
+  https://freesound.org/people/dirtydowntowner/sounds/261468/
+  used in: War Drum
+
+donkpow: "Freewheel clicks"
+  https://freesound.org/people/donkpow/sounds/156996/
+  used in: Freewheel
+
+Dreadwolf910: "Jewelry Box 01"
+  https://freesound.org/people/Dreadwolf910/sounds/607570/
+  used in: Jewel Box
+
+driftworks: "Bowling Ball.wav"
+  https://freesound.org/s/128969/
+  used in: Rumble
+
+Duasun: "Hammer and anvil"
+  https://freesound.org/people/Duasun/sounds/321889/
+  used in: Forge
+
+Dwums96: "Popping Bubble Wrap"
+  https://freesound.org/people/Dwums96/sounds/323684/
+  used in: Bubble
+
+Echograin: "plopp.wav"
+  https://freesound.org/people/Echograin/sounds/32264/
+  used in: Uncork
+
+editor_adp: "Clang 1"
+  https://freesound.org/people/editor_adp/sounds/198116/
+  used in: Ascent
+
+Eneasz: "whiteboard squeak"
+  https://freesound.org/people/Eneasz/sounds/124758/
+  used in: Check Mark
+
+EpicWizard: "Wine Glasses on contact (Clink)"
+  https://freesound.org/s/325194/
+  used in: Toast
+
+ErikCruzDev: "Whip woosh (rope swung)"
+  https://freesound.org/people/ErikCruzDev/sounds/735907/
+  used in: Whip Pan
+
+Ev3nIfItKillsME: "B8 18in Crash.wav"
+  https://freesound.org/people/Ev3nIfItKillsME/sounds/163449/
+  used in: Inhale
+
+eyesonlegs: "PaperSlide.wav"
+  https://freesound.org/s/464302/
+  used in: Paper Swipe
+
+ferventtorpor: "Elle Can 2 Water-Gain_03-01_S_L-Gain_01"
+  https://freesound.org/s/697587/
+  used in: Water Gong
+
+filmfan87: "card flick"
+  https://freesound.org/people/filmfan87/sounds/108394/
+  used in: Cardflick
+
+Fission9: "35mm Film Camera Shutter With Motorised Winder (3)"
+  https://freesound.org/people/Fission9/sounds/693869/
+  used in: Capture
+
+Fission9: "CRT TV Switches On"
+  https://freesound.org/people/Fission9/sounds/693860/
+  used in: Tube On
+
+FlashTrauma: "Reception Bell"
+  https://freesound.org/people/FlashTrauma/sounds/398281/
+  used in: Service Bell
+
+follytowers: "high-voltage-discharge-2 (Tesla coil, rotary spark gap)"
+  https://freesound.org/people/follytowers/sounds/415962/
+  used in: Arc
+
+foochie_foochie: "Kalimba (C-note)"
+  https://freesound.org/people/foochie_foochie/sounds/331047/
+  used in: Tine Note
+
+G_M_D_THREE: "MODEM_2.aif"
+  https://freesound.org/s/454650/
+  used in: Modem
+
+Garuda1982: "Bullroarer Field recording with zoom h2n"
+  https://freesound.org/people/Garuda1982/sounds/420387/
+  used in: Vortex
+
+genel: "heavy_chain_211112-152243"
+  https://freesound.org/people/genel/sounds/611673/
+  used in: Chain Drop
+
+GeorgeHopkins: "flag.wav"
+  https://freesound.org/people/GeorgeHopkins/sounds/448975/
+  used in: Flagsnap
+
+georgesavic: "Shipping Container Door"
+  https://freesound.org/people/georgesavic/sounds/593468/
+  used in: Cargo
+
+GH0STY_XD: "Putting magnets on a fridge Added a low shelf.wav"
+  https://freesound.org/people/GH0STY_XD/sounds/594451/
+  used in: Magsnap
+
+gladkiy: "Sapsan high-speed train Moscow to Saint-Petersburg passing small train station, Moscow area OMNI mics.wav"
+  https://freesound.org/people/gladkiy/sounds/333364/
+  used in: Bullet Train
+
+Glitchedtones: "Twig Snap 01.wav"
+  https://freesound.org/people/Glitchedtones/sounds/322414/
+  used in: Fracture
+
+gmni: "bamboo.wav"
+  https://freesound.org/people/gmni/sounds/67046/
+  used in: Glint
+
+gpag1: "Small servo (arduino)"
+  https://freesound.org/people/gpag1/sounds/520514/
+  used in: Servo
+
+gusgus26: "Cardboard hit 02.wav"
+  https://freesound.org/people/gusgus26/sounds/121188/
+  used in: Ascent, Whipcut
+
+Heigh-hoo: "car_door_closed.aif"
+  https://freesound.org/people/Heigh-hoo/sounds/9876/
+  used in: Coachwork
+
+Heigh-hoo: "nikonf4 (shutter, motor wind)"
+  https://freesound.org/people/Heigh-hoo/sounds/16071/
+  used in: Advance
+
+Heigh-hoo: "path_next_to_rail.aif"
+  https://freesound.org/people/Heigh-hoo/sounds/17208/
+  used in: Bullet Train
+
+Henrythetrain: "Distant Boom.wav"
+  https://freesound.org/people/Henrythetrain/sounds/142598/
+  used in: Payload
+
+Henrythetrain: "Striking a match"
+  https://freesound.org/people/Henrythetrain/sounds/175627/
+  used in: Matchstrike
+
+Hephaestus: "Pages- Turning and Riffling.flac"
+  https://freesound.org/s/232167/
+  used in: Riffle
+
+hinzebeat: "Car passing by.wav"
+  https://freesound.org/people/hinzebeat/sounds/171447/
+  used in: Overtake
+
+hisoul: "Angry Door - Wooden Entrance Open Close Slam Hard A"
+  https://freesound.org/people/hisoul/sounds/462665/
+  used in: Cathedral
+
+husky70: "Crushed Can"
+  https://freesound.org/people/husky70/sounds/157300/
+  used in: Crush
+
+hz37: "Swish wipe HZA 16-05-2022.wav"
+  https://freesound.org/people/hz37/sounds/667419/
+  used in: Blade
+
+I.fekry: "traditional stamp"
+  https://freesound.org/people/I.fekry/sounds/470710/
+  used in: Stamp
+
+IanStarGem: "Switch Flip #1"
+  https://freesound.org/people/IanStarGem/sounds/278205/
+  used in: Whipcut
+
+ikbenraar: "F16 fighter jet start up"
+  https://freesound.org/people/ikbenraar/sounds/322178/
+  used in: Turbine
+
+insanity54: "body_hit.wav"
+  https://freesound.org/people/insanity54/sounds/276600/
+  used in: Knuckle
+
+jackthemurray: "Car Door"
+  https://freesound.org/people/jackthemurray/sounds/433585/
+  used in: Ascent, Pressure
+
+James.Keeble: "Jaw Harp"
+  https://freesound.org/s/431985/
+  used in: Twang
+
+jankisjes: "coin spinning on oak table"
+  https://freesound.org/people/jankisjes/sounds/187146/
+  used in: Coin Spin
+
+JaredPaulOW: "Golf club swinging,OWI"
+  https://freesound.org/people/JaredPaulOW/sounds/595067/
+  used in: Club Swing
+
+JarredGibb: "Match - Strike and Light 02"
+  https://freesound.org/people/JarredGibb/sounds/248236/
+  used in: Matchstrike
+
+jc144940: "Rock In Water Splash-Plop 2.aif"
+  https://freesound.org/s/178736/
+  used in: Splash Cut
+
+jcdecha: "Bass_Drum_Hit_single.wav"
+  https://freesound.org/people/jcdecha/sounds/235453/
+  used in: Gran Cassa
+
+jessepash: "Switch.Big.Power.wav"
+  https://freesound.org/people/jessepash/sounds/139970/
+  used in: Blackout
+
+Joao_Janz: "Clothes Rustling Movement 13_22"
+  https://freesound.org/people/Joao_Janz/sounds/493505/
+  used in: Drape
+
+joseph.larralde: "wind gust from the corridor during a storm"
+  https://freesound.org/people/joseph.larralde/sounds/352421/
+  used in: Gust
+
+justamudkip: "Camera Shutter"
+  https://freesound.org/s/853598/
+  used in: Burst
+
+karolist: "rack tom.wav"
+  https://freesound.org/people/karolist/sounds/378681/
+  used in: Capture, Pressure
+
+kbnevel: "Velcro_Rip"
+  https://freesound.org/people/kbnevel/sounds/119862/
+  used in: Velcro
+
+keithpeter: "typewriter-olivetti-lettra-22"
+  https://freesound.org/people/keithpeter/sounds/123344/
+  used in: Type On
+
+KenRT: "Champagne Cork"
+  https://freesound.org/people/KenRT/sounds/392624/
+  used in: Uncork
+
+kerozenne: "Temple Gong 2"
+  https://freesound.org/people/kerozenne/sounds/803159/
+  used in: Tam Tam
+
+kijjaz: "Floppy Disk Read Write Eject 01 (piezo pickup)"
+  https://freesound.org/people/kijjaz/sounds/232546/
+  used in: Floppy
+
+Kinoton: "Big Firecracker"
+  https://freesound.org/people/Kinoton/sounds/414515/
+  used in: Descent, Hardbound
+
+Kinoton: "Short Whoosh, 13x"
+  https://freesound.org/people/Kinoton/sounds/427979/
+  used in: Knuckle, Slipstream
+
+Kinoton: "Whoosh #1"
+  https://freesound.org/people/Kinoton/sounds/427823/
+  used in: Blade
+
+klakmart: "BangingOilTank.wav"
+  https://freesound.org/people/klakmart/sounds/108264/
+  used in: Hull
+
+knufds: "Typewriter bell & carriage reset"
+  https://freesound.org/people/knufds/sounds/345955/
+  used in: Carriage Return
+
+kyles: "auto trunk close hard semi slam from outside.wav"
+  https://freesound.org/people/kyles/sounds/452550/
+  used in: Coachwork
+
+kyles: "bottle beer glass drop fall smash on floor or concrete"
+  https://freesound.org/people/kyles/sounds/450780/
+  used in: Shatter
+
+kyles: "concrete cinder block drop on gravel.wav"
+  https://freesound.org/people/kyles/sounds/452579/
+  used in: Monolith
+
+kyles: "door metal big heavy close kinda slam thud echo offmic.wav"
+  https://freesound.org/people/kyles/sounds/406197/
+  used in: Vault
+
+kyles: "light switch plastic on off button push clicks.flac"
+  https://freesound.org/people/kyles/sounds/455795/
+  used in: Datastream
+
+kyles: "phone rotary dial number"
+  https://freesound.org/people/kyles/sounds/637751/
+  used in: Rotary
+
+kyles: "switch big breaker metal click on, off.flac"
+  https://freesound.org/people/kyles/sounds/451933/
+  used in: Blackout
+
+kyles: "switch breaker flip on off click close various.flac"
+  https://freesound.org/people/kyles/sounds/637863/
+  used in: Latch
+
+launchsite: "Sandbag pick up and drop"
+  https://freesound.org/people/launchsite/sounds/623691/
+  used in: Sandbag
+
+ldezem: "Torch - Ignite flame on soft"
+  https://freesound.org/people/ldezem/sounds/386385/
+  used in: Ignition
+
+LexzachGames: "Pen Click"
+  https://freesound.org/people/LexzachGames/sounds/431492/
+  used in: Datastream
+
+LicaRedMoth: "Cars Driving Over Bridge Joints"
+  https://freesound.org/people/LicaRedMoth/sounds/866213/
+  used in: Overpass
+
+lmbubec: "Rolling Thunder A.wav"
+  https://freesound.org/s/119788/
+  used in: Rumble
+
+loganzsound: "Concrete Breaks Several Denoised"
+  https://freesound.org/people/loganzsound/sounds/843339/
+  used in: Monolith
+
+loganzsound: "Toy Crank Tick Single"
+  https://freesound.org/people/loganzsound/sounds/774640/
+  used in: Datastream
+
+LukaCafuka: "Walkie-talkie end of transmission"
+  https://freesound.org/s/760245/
+  used in: Roger
+
+magnuswaker: "Hard Swing 1"
+  https://freesound.org/people/magnuswaker/sounds/523230/
+  used in: Whipcut
+
+mcpable: "Slips air release v1"
+  https://freesound.org/people/mcpable/sounds/131934/
+  used in: Airlock
+
+michorvath: "Opening a can of soda"
+  https://freesound.org/people/michorvath/sounds/386887/
+  used in: Can Crack
+
+mickeymephistopheles: "Slinky "Pew!" Laser Sound"
+  https://freesound.org/s/385810/
+  used in: Laser
+
+Millavsb: "pen click.WAV"
+  https://freesound.org/people/Millavsb/sounds/197877/
+  used in: Clickpen, Crystal Tap
+
+mmaruska: "Lights Flicker On"
+  https://freesound.org/people/mmaruska/sounds/232447/
+  used in: Neon
+
+modusmogulus: "Arrow flyby (whip)"
+  https://freesound.org/people/modusmogulus/sounds/789389/
+  used in: Fletching, Unsheathe
+
+monotraum: "car door close.wav"
+  https://freesound.org/people/monotraum/sounds/208695/
+  used in: Coachwork
+
+Mr_KeybOred: "Distant Explosion"
+  https://freesound.org/people/Mr_KeybOred/sounds/372086/
+  used in: Descent
+
+Mrthenoronha: "Swoosh Swish.wav"
+  https://freesound.org/people/Mrthenoronha/sounds/369198/
+  used in: Slipstream
+
+msx2plus: "fabric shaver EMF (half speed)"
+  https://freesound.org/people/msx2plus/sounds/678344/
+  used in: Data Corrupt
+
+neirbonad1: "Metal Drum Hit.wav"
+  https://freesound.org/people/neirbonad1/sounds/178052/
+  used in: Hull
+
+NenadSimic: "Muffled Distant Explosion"
+  https://freesound.org/people/NenadSimic/sounds/149966/
+  used in: Descent, Pressure
+
+newagesoup: "MECH-KEYBOARD-01.wav"
+  https://freesound.org/people/newagesoup/sounds/348239/
+  used in: Datastream
+
+newagesoup: "Mouth-swoosh-02.wav"
+  https://freesound.org/people/newagesoup/sounds/372519/
+  used in: Descent
+
+ngruber: "Split Flap Display"
+  https://freesound.org/people/ngruber/sounds/261244/
+  used in: Split Flap
+
+nilbul: "Water splash"
+  https://freesound.org/s/404829/
+  used in: Splash Cut
+
+northern87: "Lid of chest hitting_northern87"
+  https://freesound.org/people/northern87/sounds/369988/
+  used in: Hardbound
+
+Nox_Sound: "Vehicle_Helicopter_Flyby_Close_Stereo"
+  https://freesound.org/people/Nox_Sound/sounds/546806/
+  used in: Rotorwash
+
+OBXJohn: "shooting and dribbling (wav)"
+  https://freesound.org/people/OBXJohn/sounds/262508/
+  used in: Arena
+
+OleSouWester: "crushing beer cans"
+  https://freesound.org/people/OleSouWester/sounds/573055/
+  used in: Crush
+
+ominouswhoosh: "Swiping (knife being cleaned)"
+  https://freesound.org/people/ominouswhoosh/sounds/679777/
+  used in: Blade Swipe
+
+oscaraudiogeek: "Metal mallet hits cement ground, muffled ring"
+  https://freesound.org/people/oscaraudiogeek/sounds/342888/
+  used in: Sledge
+
+parabolix: "civil defense geiger counter, Lionel model 6B"
+  https://freesound.org/people/parabolix/sounds/417424/
+  used in: Geiger
+
+patchytherat: "marble dropped on tile"
+  https://freesound.org/people/patchytherat/sounds/532149/
+  used in: Marble
+
+penguinnom: "Book Clap"
+  https://freesound.org/people/penguinnom/sounds/793442/
+  used in: Hardbound
+
+petebuchwald: "PB Bar Chimes (long)"
+  https://freesound.org/people/petebuchwald/sounds/271355/
+  used in: Glint
+
+PhenixTheCat: "Flicking a playing card"
+  https://freesound.org/people/PhenixTheCat/sounds/841390/
+  used in: Cardflick
+
+Piement_infernal: "Skate tuile pass by"
+  https://freesound.org/people/Piement_infernal/sounds/713529/
+  used in: Skate
+
+Pingel: "th_loud.wav"
+  https://freesound.org/people/Pingel/sounds/2689/
+  used in: Stormfront
+
+quantumriver: "Radio tuning-static-interference"
+  https://freesound.org/s/552160/
+  used in: Roger, Static Sweep
+
+qubodup: "Cannon Shot (US government video, public domain)"
+  https://freesound.org/people/qubodup/sounds/187767/
+  used in: Cannon
+
+qubodup: "Light Switch On Off.flac"
+  https://freesound.org/people/qubodup/sounds/183994/
+  used in: Rocker
+
+RealSquink: "Camera - Modern Compact (Lens, AF and Shutter)"
+  https://freesound.org/people/RealSquink/sounds/826117/
+  used in: Lens
+
+Rehanjo: "Bowling.wav"
+  https://freesound.org/s/593593/
+  used in: Strike
+
+Reitanna: "cccrack.wav"
+  https://freesound.org/people/Reitanna/sounds/217760/
+  used in: Fracture
+
+revdrmr: "Tally Counter.WAV"
+  https://freesound.org/s/664698/
+  used in: Tally
+
+richwise: "Sportsbike Flyby"
+  https://freesound.org/people/richwise/sounds/361404/
+  used in: Speed Ramp
+
+rifualk: "plastic tube lid pop snap"
+  https://freesound.org/s/623854/
+  used in: Tube Pop
+
+Robo9418: "Bone Crack!"
+  https://freesound.org/people/Robo9418/sounds/869107/
+  used in: Fracture
+
+Robo9418: "Rope Swinging"
+  https://freesound.org/people/Robo9418/sounds/841835/
+  used in: Whipcut
+
+RutgerMuller: "Detuned_Piano_PowerChord_orSomething (broken piano, Zoom H4n)"
+  https://freesound.org/people/RutgerMuller/sounds/449764/
+  used in: Reverse Piano
+
+ryancacophony: "singing bowl sing"
+  https://freesound.org/people/ryancacophony/sounds/202004/
+  used in: Halo
+
+Sadiquecat: "Dji Mavic Mini 2 Take-off flyby landing LR XY Zoom H5 mic"
+  https://freesound.org/s/683296/
+  used in: Drone Pass, Spin Up
+
+Sadiquecat: "Whoosh - Long Bamboo stick - OS ST 13"
+  https://freesound.org/people/Sadiquecat/sounds/855844/
+  used in: Blade
+
+Sailor55: "Pile driver, marina dock posts"
+  https://freesound.org/people/Sailor55/sounds/222037/
+  used in: Pile Driver
+
+SamsterBirdies: "DVD disc drive spinup/down"
+  https://freesound.org/people/SamsterBirdies/sounds/594043/
+  used in: Powerdown
+
+SamsterBirdies: "Sword draw unsheathe (machete)"
+  https://freesound.org/people/SamsterBirdies/sounds/581594/
+  used in: Unsheathe
+
+samueljustice00: "MOTOR BLU RAY PLAYER HI TECH MOTOR SERVO ELECTRIC H4N NTG3"
+  https://freesound.org/people/samueljustice00/sounds/150112/
+  used in: Servo
+
+Sandermotions: "Heavy steel door closing and locking"
+  https://freesound.org/people/Sandermotions/sounds/275441/
+  used in: Bulkhead
+
+saturdaysoundguy: "Shirt Whoosh 1.wav"
+  https://freesound.org/people/saturdaysoundguy/sounds/391448/
+  used in: Cape
+
+saturdaysoundguy: "Slingshot Fly by 2 (longbow)"
+  https://freesound.org/people/saturdaysoundguy/sounds/394186/
+  used in: Fletching
+
+Selector: "hit of orchestral cymbals and bass drum"
+  https://freesound.org/people/Selector/sounds/385011/
+  used in: Gran Cassa
+
+seth-m: "soda pour"
+  https://freesound.org/s/341067/
+  used in: Fizz
+
+sgossner: "Gong - gong_smack_low_1 (VSCO 2 CE, public-domain sampling project)"
+  https://freesound.org/people/sgossner/sounds/375557/
+  used in: Tam Tam
+
+SirMediabert: "clink of glasses"
+  https://freesound.org/people/SirMediabert/sounds/269395/
+  used in: Crystal Tap
+
+SkeetMasterFunk69: "pen clicking.wav"
+  https://freesound.org/people/SkeetMasterFunk69/sounds/235563/
+  used in: Clickpen
+
+snowflakes: "whip02.wav"
+  https://freesound.org/people/snowflakes/sounds/72190/
+  used in: Whipcut
+
+soneproject: "cartbox kick drum.wav"
+  https://freesound.org/people/soneproject/sounds/118510/
+  used in: Fracture
+
+Sonic-ranger: "Bullroarer"
+  https://freesound.org/people/Sonic-ranger/sounds/242926/
+  used in: Vortex
+
+SoundCollectah: "finger snap 02"
+  https://freesound.org/people/SoundCollectah/sounds/109400/
+  used in: Snap
+
+Spoodlesby: "Coffee Can Horror 1"
+  https://freesound.org/people/Spoodlesby/sounds/689251/
+  used in: Tension
+
+stecman: "Automatic tapedeck rewind, fastforward, play"
+  https://freesound.org/people/stecman/sounds/376058/
+  used in: Rewind
+
+Stefan021: "Film Projector - Long Run with Finish"
+  https://freesound.org/people/Stefan021/sounds/412145/
+  used in: Projector
+
+SyntaxSeed: "Gas Torch Light"
+  https://freesound.org/people/SyntaxSeed/sounds/244229/
+  used in: Ignition
+
+taylorsyoung@gmail.com: "Punch_1-2.wav"
+  https://freesound.org/people/taylorsyoung@gmail.com/sounds/94778/
+  used in: Knuckle
+
+Terry93D: "Timpani C2"
+  https://freesound.org/people/Terry93D/sounds/369394/
+  used in: Timpani
+
+THC-1138: "WoodBlocks.wav"
+  https://freesound.org/s/70785/
+  used in: Woodblock
+
+TheLittleCrow: "Wooden Planks Dropping on Concrete, Breaking Wood"
+  https://freesound.org/people/TheLittleCrow/sounds/589866/
+  used in: Lumber
+
+TheM00n1985: "Vacuum_Cleaner_Start_idle_Stop_01"
+  https://freesound.org/people/TheM00n1985/sounds/483361/
+  used in: Suck Back
+
+TheWoodlandNomad: "Light Switch"
+  https://freesound.org/people/TheWoodlandNomad/sounds/363084/
+  used in: Rocker
+
+tierrafilm@gmail.com: "ship horn very close"
+  https://freesound.org/s/420716/
+  used in: Braam
+
+tix99: "Glass Ping"
+  https://freesound.org/people/tix99/sounds/745014/
+  used in: Crystal Tap
+
+tmkappelt: "Zipper_fast"
+  https://freesound.org/people/tmkappelt/sounds/85712/
+  used in: Zip
+
+trader_one: "Hit by metal baseball bat"
+  https://freesound.org/s/684607/
+  used in: Bat Crack
+
+trezz77: "powerfull horn"
+  https://freesound.org/s/546528/
+  used in: Horn Drop
+
+trivialAccapella: "18'' crash swell 2.aif"
+  https://freesound.org/people/trivialAccapella/sounds/425434/
+  used in: Ascent
+
+TRP: "Flock of pigeons flies away, wind flaps"
+  https://freesound.org/people/TRP/sounds/616623/
+  used in: Wingbeat
+
+TRP: "interior car seatbelt on off clicking, foley"
+  https://freesound.org/people/TRP/sounds/567101/
+  used in: Buckle
+
+TRP: "Waves crashing on rocks, spray, storm at sea"
+  https://freesound.org/people/TRP/sounds/574542/
+  used in: Breakwater
+
+TRP: "Whirly tube, four pitches, harmonic series, circular swinging, large room"
+  https://freesound.org/people/TRP/sounds/577327/
+  used in: Whirl
+
+tutyfruty0024: "Zippo.aif"
+  https://freesound.org/people/tutyfruty0024/sounds/152547/
+  used in: Lidflip
+
+uEffects: "Zipper Zip"
+  https://freesound.org/people/uEffects/sounds/324659/
+  used in: Zip
+
+unfa: "Jet Flyby 1"
+  https://freesound.org/people/unfa/sounds/168079/
+  used in: Afterburner
+
+uniuniversal: "Rollershutter_IT"
+  https://freesound.org/people/uniuniversal/sounds/617980/
+  used in: Shutter
+
+vacuumfan7072: "camera-video-button-press-2.wav"
+  https://freesound.org/people/vacuumfan7072/sounds/265767/
+  used in: Latch
+
+vacuumfan7072: "clang.wav"
+  https://freesound.org/people/vacuumfan7072/sounds/396032/
+  used in: Pressure, Vault
+
+Valerie-Vivegnis: "26.07.26- Underwater Bubble"
+  https://freesound.org/people/Valerie-Vivegnis/sounds/865358/
+  used in: Undertow
+
+vckhaze: "Single Finger Snap"
+  https://freesound.org/people/vckhaze/sounds/332604/
+  used in: Snap
+
+velcronator: "Whoosh 03"
+  https://freesound.org/people/velcronator/sounds/733890/
+  used in: Drape
+
+vibe_crc: "zippo_light_5shots.wav"
+  https://freesound.org/people/vibe_crc/sounds/47988/
+  used in: Lidflip
+
+victormalloy: "Lotus Elise start rev idle.aif"
+  https://freesound.org/s/113205/
+  used in: Launch
+
+viertelnachvier: "old dot-matrix printer (Epson LX-400)"
+  https://freesound.org/people/viertelnachvier/sounds/181420/
+  used in: Dot Matrix
+
+VizAion: "Metallic Hits, Strings, Inside Piano, Sequence 2"
+  https://freesound.org/people/VizAion/sounds/795595/
+  used in: Piano Frame
+
+vonz: "Thunder (Kraków, Poland, 20.05.2013)"
+  https://freesound.org/people/vonz/sounds/188767/
+  used in: Stormfront
+
+Vrymaa: "Chains - heavy"
+  https://freesound.org/people/Vrymaa/sounds/734608/
+  used in: Chain Drop
+
+Vrymaa: "Ice - lake fractures"
+  https://freesound.org/people/Vrymaa/sounds/737896/
+  used in: Frozen Lake
+
+Vrymaa: "Perfume - Spray"
+  https://freesound.org/people/Vrymaa/sounds/734602/
+  used in: Spritz
+
+wlabarron: "Whistling gas kettle coming to the boil"
+  https://freesound.org/people/wlabarron/sounds/507937/
+  used in: Kettle
+
+wwstudioswastaken: "Ice_Bending_01"
+  https://freesound.org/people/wwstudioswastaken/sounds/621138/
+  used in: Frozen Lake
+
+xdrav: "rotary_swich_relay.wav"
+  https://freesound.org/people/xdrav/sounds/112844/
+  used in: Airlock, Relaybank
+
+Yarmonics: "B_2 Bowling ball striking pins.wav"
+  https://freesound.org/s/441856/
+  used in: Strike
+
+yosarrian: "underwater"
+  https://freesound.org/people/yosarrian/sounds/179927/
+  used in: Undertow
+
+yottasounds: "Computer Keyboard - single key - type 5 - shift.wav"
+  https://freesound.org/people/yottasounds/sounds/380145/
+  used in: Datastream
+
+Yoyodaman234: "Metal Impact 2"
+  https://freesound.org/people/Yoyodaman234/sounds/334679/
+  used in: Vault
+
+zaphod1984: "Freight Elevator"
+  https://freesound.org/people/zaphod1984/sounds/186731/
+  used in: Freight
+
+Recordings from Kenney (kenney.nl), CC0 1.0: 5
+
+Kenney Interface Sounds: glitch_001.wav
+  https://kenney.nl/assets/interface-sounds
+  used in: Glitch Snap
+
+Kenney Interface Sounds: glitch_002.wav
+  https://kenney.nl/assets/interface-sounds
+  used in: Glitch Snap
+
+Kenney Interface Sounds: glitch_004.wav
+  https://kenney.nl/assets/interface-sounds
+  used in: Glitch Snap
+
+Kenney UI Audio: switch11.wav
+  https://kenney.nl/assets/ui-audio
+  used in: Magnetic Dock
+
+Kenney UI Audio: switch22.wav
+  https://kenney.nl/assets/ui-audio
+  used in: Magnetic Dock
